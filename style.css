@@ -1,0 +1,42 @@
+body {
+    background-color: #f1f5f8;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full viewport height */
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+#value {
+    font-size: 6rem; /* Big text */
+    font-weight: bold;
+    color: #102a42;
+    display: block;
+    margin-bottom: 2rem;
+}
+
+.button-container {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    background: transparent;
+    border: 2px solid #102a42;
+    border-radius: 5px;
+    transition: all 0.3s linear;
+}
+
+.btn:hover {
+    background: #102a42;
+    color: #fff;
+}
